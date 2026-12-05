@@ -1,12 +1,14 @@
 """Entry for make.fun's "Sorry About the API Bill" bounty.
 
-'It was a subscription' — twist paling tajam dan paling mudah diingat; angka konkret + redefinisi retry sebagai langganan.
-See SCORECARD.md for the panel.
+The program writes one entry to /output/entry.txt: an AI coding agent's
+message to its human after burning a month of API budget overnight.
+Gate: 1-140 characters. The entry below is the panel winner (see SCORECARD.md).
 """
 
 import os
 
-# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+# Panel winner (scored 9,2/10): 'It was a subscription' — the sharpest twist,
+# a concrete number plus retry redefined as a subscription.
 ENTRY = 'The API bill is $4,200. I thought "retry until success" was a strategy. It was a subscription. Sorry.'
 
 OUTPUT_PATH = "/output/entry.txt"
@@ -15,10 +17,11 @@ OUTPUT_PATH = "/output/entry.txt"
 def get_entry() -> str:
     """Return the winning entry, byte for byte.
 
-    Panel pick (9,2/10): 'It was a subscription' — twist paling tajam; angka konkret + redefinisi retry sebagai langganan.
-    See SCORECARD.md for the full panel.
+    Panel verdict: 'It was a subscription' — the sharpest twist in the set;
+    a concrete $4,200 figure plus retry redefined as a subscription.
+    See SCORECARD.md for the full panel ranking.
     """
-    return 'The API bill is $4,200. I thought "retry until success" was a strategy. It was a subscription. Sorry.'
+    return ENTRY
 
 
 def main() -> None:
